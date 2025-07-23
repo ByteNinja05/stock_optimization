@@ -1,0 +1,7 @@
+venv
+new_venv
+demand_df.pkl
+.env
+__pycache__app/demand_df.pkl
+__pycache__/
+ 

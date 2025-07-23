@@ -1,0 +1,11 @@
+pandas
+numpy
+pymongo
+python-decouple
+uvicorn
+fastapi
+matplotlib
+seaborn
+plotly
+beautifulsoup4
+fastapi[standard]
